@@ -409,14 +409,6 @@ DEVICE_FRAMEWORK_MANIFEST_FILE := device/qcom/neo61/framework_manifest.xml
 # Enable compilation of image_generation_tool
 TARGET_USES_IMAGE_GEN_TOOL := true
 
-# QCV allows multiple chipsets to be supported on a single vendor.
-# Add vintf device manifests for chipsets in neo61 QCV family below.
-ifeq ($(TARGET_USES_QMAA), true)
-TARGET_USES_QCV := false
-else
-TARGET_USES_QCV := true
-endif
-
 DEVICE_MANIFEST_FILE := device/qcom/neo61/manifest.xml
 
 #Audio DLKM
