@@ -250,10 +250,10 @@ ifeq ($(TARGET_USES_QMAA), true)
 ifneq ($(TARGET_USES_QMAA_OVERRIDE_WLAN), true)
 include device/qcom/wlan/default/BoardConfigWlan.mk
 else
-#include device/qcom/wlan/neo61/BoardConfigWlan.mk
+include device/qcom/wlan/neo61/BoardConfigWlan.mk
 endif
 else
-# include device/qcom/wlan/neo61/BoardConfigWlan.mk
+include device/qcom/wlan/neo61/BoardConfigWlan.mk
 endif
 endif
 
