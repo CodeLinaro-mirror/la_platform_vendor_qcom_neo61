@@ -45,7 +45,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
     <hal format="hidl">
         <name>android.hardware.audio</name>
         <transport>hwbinder</transport>
-        <version>7.1</version>
+        <version>7.0</version>
         <interface>
             <name>IDevicesFactory</name>
             <instance>default</instance>
@@ -70,14 +70,14 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
             <instance>dspservice</instance>
         </interface>
     </hal>
-    <hal format="aidl">
+    <!--<hal format="aidl">
         <name>android.hardware.gatekeeper</name>
         <version>1</version>
         <interface>
             <name>IGatekeeper</name>
             <instance>default</instance>
         </interface>
-    </hal>
+    </hal>-->
     <!-- NFC HAL service -->
     <hal format="aidl">
         <name>android.hardware.nfc</name>
@@ -89,11 +89,11 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         <version>1</version>
         <fqname>INxpNfc/default</fqname>
     </hal>
-    <hal format="aidl">
+    <!--<hal format="aidl">
         <name>android.hardware.secure_element</name>
         <version>1</version>
         <fqname>ISecureElement/eSE1</fqname>
-    </hal>
+    </hal>-->
 
    <!-- IMS UCE Service -->
    <hal format="hidl">
@@ -291,4 +291,81 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         <version>3</version>
         <fqname>IRemotelyProvisionedComponent/strongbox</fqname>
     </hal>
+
+    <!-- Tether Offload -->
+    <hal format="hidl">
+      <name>android.hardware.tetheroffload.config</name>
+      <transport>hwbinder</transport>
+      <version>1.0</version>
+      <interface>
+          <name>IOffloadConfig</name>
+          <instance>default</instance>
+      </interface>
+    </hal>
+
+    <hal format="hidl">
+      <name>android.hardware.tetheroffload.control</name>
+      <transport>hwbinder</transport>
+      <version>1.1</version>
+      <interface>
+          <name>IOffloadControl</name>
+          <instance>default</instance>
+      </interface>
+    </hal>
+
+    <!--TuiComm-->
+    <hal format="hidl">
+        <name>vendor.qti.hardware.tui_comm</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>ITuiComm</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+
+    <!--  Soter service -->
+    <hal format="hidl">
+        <name>vendor.qti.hardware.soter</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>ISoter</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+
+    <!--  Eid service -->
+    <hal format="hidl">
+        <name>vendor.qti.hardware.eid</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IEid</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+
+    <!-- Camera PostProcessing service -->
+    <hal format="hidl">
+        <name>vendor.qti.hardware.camera.postproc</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IPostProcService</name>
+            <instance>camerapostprocservice</instance>
+        </interface>
+    </hal>
+
+    <!-- Camera AON service -->
+    <hal format="hidl">
+        <name>vendor.qti.hardware.camera.aon</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IAONService</name>
+            <instance>aoncameraservice</instance>
+        </interface>
+    </hal>
+
 </manifest>
