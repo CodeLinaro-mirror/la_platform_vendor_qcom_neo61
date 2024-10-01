@@ -204,7 +204,7 @@ TARGET_KERNEL_DLKM_SECUREMSM_QTEE_OVERRIDE := true
 TARGET_KERNEL_DLKM_THERMAL_OVERRIDE := true
 TARGET_KERNEL_DLKM_TOUCH_OVERRIDE := true
 TARGET_KERNEL_DLKM_VIDEO_OVERRIDE := true
-TARGET_KERNEL_DLKM_WLAN_OVERRIDE := false
+TARGET_KERNEL_DLKM_WLAN_OVERRIDE := true
 TARGET_KERNEL_DLKM_MMRM_OVERRIDE := true
 TARGET_KERNEL_DLKM_DATARMNET_OVERRIDE := true
 TARGET_KERNEL_DLKM_DATARMNETEXT_OVERRIDE := true
@@ -284,10 +284,10 @@ ifeq ($(TARGET_USES_QMAA), true)
 ifneq ($(TARGET_USES_QMAA_OVERRIDE_WLAN), true)
 include device/qcom/wlan/default/wlan.mk
 else
-#include device/qcom/wlan/neo61/wlan.mk
+include device/qcom/wlan/neo61/wlan.mk
 endif
 else
-# include device/qcom/wlan/neo61/wlan.mk
+include device/qcom/wlan/neo61/wlan.mk
 endif
 
 #----------------------------------------------------------------------
