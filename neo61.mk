@@ -132,7 +132,7 @@ TARGET_USES_QMAA_OVERRIDE_MSM_BUS_MODULE := true
 TARGET_USES_QMAA_OVERRIDE_KERNEL_TESTS_INTERNAL := true
 TARGET_USES_QMAA_OVERRIDE_MSMIRQBALANCE := true
 TARGET_USES_QMAA_OVERRIDE_DRM    := false
-TARGET_USES_QMAA_OVERRIDE_KMGK := false
+TARGET_USES_QMAA_OVERRIDE_KMGK := true
 TARGET_USES_QMAA_OVERRIDE_MSMIRQBALANCE := true
 TARGET_USES_QMAA_OVERRIDE_VPP := true
 TARGET_USES_QMAA_OVERRIDE_GP := true
@@ -587,6 +587,8 @@ ifneq ($(TARGET_USES_QMAA), true)
 ifeq ($(TARGET_USES_QMAA_OVERRIDE_ANDROID_CORE),true)
 #enable virtualization service
 $(call inherit-product, packages/modules/Virtualization/apex/product_packages.mk)
+PRODUCT_COPY_FILES += \
+   packages/modules/Virtualization/apex/permissions/features_com.android.virt.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/features_com.android.virt.xml
 endif
 endif
 
