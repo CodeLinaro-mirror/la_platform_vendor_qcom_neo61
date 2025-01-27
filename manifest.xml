@@ -347,15 +347,4 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         </interface>
     </hal>
 
-    <!-- Camera AON service -->
-    <hal format="hidl">
-        <name>vendor.qti.hardware.camera.aon</name>
-        <transport>hwbinder</transport>
-        <version>1.0</version>
-        <interface>
-            <name>IAONService</name>
-            <instance>aoncameraservice</instance>
-        </interface>
-    </hal>
-
 </manifest>
