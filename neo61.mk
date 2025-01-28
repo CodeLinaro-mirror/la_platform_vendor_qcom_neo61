@@ -52,6 +52,10 @@ PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 4096
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.soc.manufacturer=QTI
 
+# Set SoC model property
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.soc.model=SAR2130P
+
 # For QSSI builds, we should skip building the system image. Instead we build the
 # "non-system" images (that we support).
 
@@ -582,13 +586,6 @@ $(call inherit-product-if-exists, frameworks/base/data/sounds/AudioPackageGo.mk)
 
 # Enable support for APEX updates
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
-
-ifneq ($(TARGET_USES_QMAA), true)
-ifeq ($(TARGET_USES_QMAA_OVERRIDE_ANDROID_CORE),true)
-#enable virtualization service
-$(call inherit-product, packages/modules/Virtualization/apex/product_packages.mk)
-endif
-endif
 
 ###################################################################################
 # This is the End of target.mk file.
