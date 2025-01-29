@@ -336,15 +336,4 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         </interface>
     </hal>
 
-    <!-- Camera PostProcessing service -->
-    <hal format="hidl">
-        <name>vendor.qti.hardware.camera.postproc</name>
-        <transport>hwbinder</transport>
-        <version>1.0</version>
-        <interface>
-            <name>IPostProcService</name>
-            <instance>camerapostprocservice</instance>
-        </interface>
-    </hal>
-
 </manifest>
