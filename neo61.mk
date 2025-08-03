@@ -89,11 +89,6 @@ else
 BOARD_ABL_SIMPLE := true
 endif
 
-
-# Add power state services
-PRODUCT_PACKAGES += vendor.qti.hardware.power.powerstateservice@1.0-service vendor.qti.hardware.power.powerstateutility@1.0-service powerstatetest-hibernate vendor.qti.hardware.power.powerstateservice@1.0 vendor.qti.hardware.power.powerstateservice@1.0-service.rc vendor.qti.hardware.power.powerstateutility@1.0 powerstateutility.rc
-
-
 NEED_AIDL_NDK_PLATFORM_BACKEND := true
 
 # Set SYSTEMEXT_SEPARATE_PARTITION_ENABLE if was not already set (set earlier via build.sh).
@@ -328,9 +323,6 @@ TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
 QCOM_BOARD_PLATFORMS += neo61
 
 TARGET_USES_QSSI := true
-
-# Flag to enable Hibernate
-TARGET_SUPPORTS_S2D := true
 
 ###QMAA Indicator Start###
 
