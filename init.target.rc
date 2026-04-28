@@ -98,6 +98,11 @@ on boot
     chown system /sys/devices/system/cpu/hyp_core_ctl/enable
     chown system /sys/devices/system/cpu/hyp_core_ctl/hcc_min_freq
 
+#Start Qvirt vendor service for VM interactions
+on property:vendor.virt.service.enabled=true && property:ro.vm.ssr.enable=true
+   enable vendor.qvirtvendorservice
+   start vendor.qvirtvendorservice
+
 on property:vendor.display.lcd_density=560
    setprop dalvik.vm.heapgrowthlimit 256m
 
