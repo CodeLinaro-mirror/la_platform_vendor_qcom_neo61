@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: BSD-3-Clause-Clear
 
 # Initialise list of supported SoC IDs
-supported_socs="739 740"
+supported_socs="739 740 554 579"
 
 # Read current SoC ID
 if [ -f /sys/devices/soc0/soc_id ]; then
