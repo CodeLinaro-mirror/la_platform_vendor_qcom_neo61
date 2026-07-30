@@ -488,10 +488,6 @@ $(warning "BOARD_VNDK_VERSION = $(BOARD_VNDK_VERSION), RECOVERY_SNAPSHOT_VERSION
 
 TARGET_MOUNT_POINTS_SYMLINKS := false
 
-# Fingerprint feature
-PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml \
-
 # system prop for enabling QFS (QTI Fingerprint Solution)
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.vendor.qfp=true
@@ -594,6 +590,8 @@ $(call inherit-product-if-exists, frameworks/base/data/sounds/AudioPackageGo.mk)
 
 #########################End of Go configs########################################
 
+PRODUCT_COPY_FILES += \
+    device/qcom/neo61/data/etc/go_managed_users_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/go_managed_users_hardware.xml
 
 
 
